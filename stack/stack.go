@@ -16,8 +16,6 @@ Requirements: Implement three methods:
 	- size(): return number of elements in stack
 	- isEmpty(): return true if stack is empty, false otherwise
 	- clear(): remove all elements from stack
-
-The Challenge: Use a pointer receiver (func (s *Stack) ...) so that your methods actually modify the underlying slice. Handle the "Empty Stack" case by returning a custom error.
 */
 
 type IStack interface {
